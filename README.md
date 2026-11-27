@@ -28,36 +28,6 @@ The project uses the UCI credit-card default dataset and provides a complete wor
 
 Python · Flask · scikit-learn · Pandas · NumPy · Matplotlib · Seaborn
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9 or later
-- pip
-
-### Installation
-
-```bash
-git clone https://github.com/Akashshiva/Credit_Card_Default_Classification.git
-cd Credit_Card_Default_Classification/app
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-### Run the Application
-
-From the `app/` directory:
-
-```bash
-python app.py
-```
-
-The service runs on port `8080` by default. Open `http://localhost:8080` in a browser and submit the requested account details.
-
 ## Model Inputs
 
 The prediction interface uses account-limit, demographic, repayment-status, billing-amount, and payment-amount variables. Refer to `app/app.py` for the exact required fields and to the notebooks for the training workflow.
@@ -66,7 +36,3 @@ The prediction interface uses account-limit, demographic, repayment-status, bill
 
 - This is an educational risk-modeling project, not financial advice or an automated credit-decisioning system.
 - Any operational use would require fairness testing, explainability, monitoring, data-governance controls, and independent validation.
-
-## License
-
-No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
